@@ -47,6 +47,8 @@ section h2 { margin-bottom: 8px; }
 .head .icon { width: 72px; height: 72px; border-radius: 17px; margin-bottom: 24px; }
 .head h1 { margin-bottom: 8px; }
 .head .lead { font-size: 18px; margin-bottom: 4px; }
+.get { display: inline-block; margin-top: 12px; padding: 12px 20px; border-radius: 10px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; }
+.get:hover { opacity: .85; }
 .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 40px 0; }
 .shots img { width: 100%; aspect-ratio: 405 / 720; object-fit: cover; border-radius: 10px; background: var(--line); }
 @media (max-width: 520px) { .shots { grid-template-columns: repeat(2, 1fr); } }
